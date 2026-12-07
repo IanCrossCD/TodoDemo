@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Todo App</string>
+    <string name="todos_title">Ian\'s Todos</string>
+    <string name="add_todo_title">Add todo</string>
+    <string name="add_todo_submit">Add</string>
+    <string name="add_todo_more_options">More options</string>
+    <string name="todo_import_demo">Download demo todos</string>
+    <string name="todo_import_demo_empty">No new demo todos to import.</string>
+    <string name="todo_import_demo_failed">Couldn\'t download demo todos. Try again.</string>
+    <plurals name="todo_import_demo_success">
+        <item quantity="one">Imported %d demo todo.</item>
+        <item quantity="other">Imported %d demo todos.</item>
+    </plurals>
+    <string name="close">Close</string>
+    <string name="todo_name_label">Name</string>
+    <string name="todo_name_required">Name can\'t be empty.</string>
+    <string name="todo_add_failed">Couldn\'t add todo. Try again.</string>
+    <string name="todo_deleted">Deleted %1$s</string>
+    <string name="undo">Undo</string>
+    <string name="todo_read_failed">Couldn\'t read todos.</string>
+    <string name="todo_update_failed">Couldn\'t update todo. Try again.</string>
+    <string name="todo_delete_failed">Couldn\'t delete todo. Try again.</string>
+    <string name="todo_empty">No todos yet</string>
+    <string name="todo_empty_message">Create a todo to get started.</string>
+    <string name="upcoming_todos">Upcoming</string>
+    <string name="completed_todos">Completed</string>
+    <string name="completed_expanded">Expanded</string>
+    <string name="completed_collapsed">Collapsed</string>
+    <string name="delete">Delete</string>
+    <string name="todo_delete_action">Delete %1$s</string>
+</resources>
